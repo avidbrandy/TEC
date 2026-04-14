@@ -1,0 +1,17 @@
+[app]
+allowed_hosts = localhost
+# static_root =
+
+# Set to False in production
+debug = False
+
+# Set to True to use SQLite instead of PostgreSQL (useful for local dev/testing)
+use_sqlite_db = False
+
+[database]
+password = your_password_here
+user = your_db_user
+host = localhost
+port = 5432
+db_name = tec
+sslmode = disable
